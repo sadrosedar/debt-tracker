@@ -1,0 +1,7 @@
+{
+  "name": "money-tracker",
+  "private": true,
+  "dependencies": {
+    "googleapis": "^131.0.0"
+  }
+}
